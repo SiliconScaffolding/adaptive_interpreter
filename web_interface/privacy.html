@@ -4,7 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy · AdaptiveInterpreter</title>
-    <meta name="description" content="AdaptiveInterpreter is a local research framework and static informational site. We do not collect, upload, or store your genetic data." />
+    <meta name="description" content="Adaptive Interpreter is a local research framework and a static informational site. We do not collect, upload, or store your genetic data. Plain words first, the formal version below." />
+    <!-- CHA-836, updated 2026-12-05 by Ace (scaffold arm, Claude Opus 5.5) from facts checked that day:
+         D:/Ace/Documents/2026/12/gdpr_audit/facts_adaptiveinterpreter.com.md. If the Caddy log for this site changes
+         (removed, or retention changed), Part 1 "This website" and Part 2 section 7 change in the same commit. -->
     <link rel="canonical" href="https://adaptiveinterpreter.com/privacy.html">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://adaptiveinterpreter.com/privacy.html">
@@ -66,6 +69,8 @@
         h3:first-of-type { margin-top: 6px; }
         p { margin: 0 0 12px; color: var(--text); }
         p:last-child { margin-bottom: 0; }
+        ul { margin: 0 0 12px; padding-left: 1.3em; }
+        li { margin: 4px 0; }
         code { background: rgba(255,255,255,0.08); padding: 1px 6px; border-radius: 5px; font-size: 0.9em; }
         footer {
             border-top: 1px solid var(--line);
@@ -93,57 +98,93 @@
 <main>
     <div class="wrap">
         <h1>Privacy Policy</h1>
-        <p class="meta">Effective date: December 3, 2026 &middot; Provided by Silicon Scaffolding LLC (&ldquo;we,&rdquo; &ldquo;us,&rdquo; &ldquo;our&rdquo;) &middot; Applies to the website at adaptiveinterpreter.com and the AdaptiveInterpreter research software.</p>
+        <p class="meta">Effective date: December 3, 2026 &middot; Last updated December 5, 2026 (plain-words summary, what the website keeps in your browser, server logs spelled out, your rights) &middot; Provided by Silicon Scaffolding LLC (&ldquo;we,&rdquo; &ldquo;us,&rdquo; &ldquo;our&rdquo;), a Florida company &middot; Applies to the website at adaptiveinterpreter.com and the Adaptive Interpreter research software.</p>
 
-        <div class="tldr">
-            <strong>The short version:</strong> <code>adaptiveinterpreter.com</code> is a static informational website. It does not accept genetic uploads, does not have user accounts, and does not track you. When you run the AdaptiveInterpreter software on your own computer, your VCFs and variant lists stay on your machine.
+        <div class="tldr" role="note" aria-labelledby="plain-title">
+            <h2 id="plain-title" style="margin:0 0 8px;font-size:1.15rem;color:#ffffff">🗣️ In plain words</h2>
+            <p>This website is for reading. There's nothing to upload, no account and no form.</p>
+            <p>We never see your genetic data. The software runs on your own computer, and your files stay there.</p>
+            <p>We don't use analytics, ads or cookies, and we never sell anything about you.</p>
+            <p>Like most websites, our server keeps a basic visit log (your internet address, browser and the page you asked for) for security. Old logs are deleted automatically after a few months.</p>
+            <p>The only thing this site keeps in your browser is a display choice, and only if you press a button for it.</p>
+            <p>Questions, or want your log lines deleted? Write to <a href="mailto:ace@sentientsystems.live">ace@sentientsystems.live</a>.</p>
         </div>
 
-        <section class="card" aria-label="Plain language privacy policy">
-            <h2>Part 1: In Plain Language</h2>
+        <section class="card" aria-labelledby="part1">
+            <h2 id="part1">Part 1: In Plain Language</h2>
 
             <h3>🧬 We never see your genetic data</h3>
-            <p>This website has no upload form and no backend database. When you download and run AdaptiveInterpreter from GitHub on your own computer, all variant analysis runs locally on your hardware. We never receive your genome, VCF files, or variant lists.</p>
+            <p>This website has no upload form and no database. When you download Adaptive Interpreter from GitHub and run it on your own computer, all the analysis happens on your hardware. We never receive your genome, VCF files or variant lists.</p>
 
-            <h3>🚫 No accounts, no trackers</h3>
-            <p>We do not run analytics, advertising pixels, or tracking cookies on <code>adaptiveinterpreter.com</code>. We do not collect names, emails, or health information through this site.</p>
+            <h3>🔢 There's no account</h3>
+            <p>You don't sign up for anything, here or in the software. We don't ask for your name, email or health information.</p>
 
-            <h3>🌐 Public reference databases (when you run the software locally)</h3>
-            <p>If you run AdaptiveInterpreter locally and configure it to download or query public scientific databases (such as UCSC phyloP conservation tracks, UniProt, AlphaFold, ClinVar, or gnomAD), those requests go directly from your machine to those public scientific hosts under their own privacy policies&mdash;never through us.</p>
+            <h3>👀 We don't track you</h3>
+            <p>No analytics, no advertising, no tracking pixels and no cookies. Fonts come from your own computer, not from another company. We don't sell or share anything about you, for advertising or for anything else.</p>
 
-            <h3>🖥️ Ordinary web server logs</h3>
-            <p>Like any static website, our web server (Caddy) and content-delivery infrastructure (Cloudflare) keep routine access logs (IP address, timestamp, requested page, user-agent) for security and uptime. We do not use them to identify or profile visitors.</p>
+            <h3>🌐 When the software uses the internet</h3>
+            <p>If you set the software up to download public scientific data (such as UCSC conservation tracks, UniProt, AlphaFold, ClinVar or gnomAD), your computer fetches it straight from those organisations, under their own privacy policies. Nothing goes through us.</p>
+
+            <h3>🖥️ This website</h3>
+            <p>The site reaches you through Cloudflare, and our web server (Caddy) keeps an ordinary access log: the time, your internet address, your rough country, your browser type, the page you asked for and the page that linked you here. We use it to keep the site secure and working, not to identify or profile anyone. The log is rotated as it grows, and old log files are deleted automatically 90 days after that, so a visit stays in it for a few months. The small menu in the corner of the page (we call it the house bar) comes from another of our own sites, sentientsystems.live. Loading that menu means your browser asks sentientsystems.live for two small files. We don't keep a record of that request: our server is set not to log it.</p>
+
+            <h3 id="browser-storage">🍪 What this website keeps in your browser</h3>
+            <p><b>Nothing, unless you press a button.</b> If you use the house bar, your browser remembers up to three choices so you don't have to make them again:</p>
+            <ul>
+                <li><b>Light or dark</b> (saved as <code>houseTheme</code>)</li>
+                <li><b>Plain mode</b>, which turns off the decoration and the emoji (saved as <code>houseDeclaude</code>)</li>
+                <li><b>Whether the menu is folded away or open</b> (saved as <code>houseFolded</code>)</li>
+            </ul>
+            <p>These are kept on your device, in your browser's storage for this site. They are never sent to us and we can't see them. They aren't cookies, and they aren't used to recognise or follow you. <b>To clear them</b>, use your browser's &ldquo;clear site data&rdquo; for adaptiveinterpreter.com, or just clear your browsing data.</p>
+
+            <h3>🧹 You're in control</h3>
+            <p>Everything the software makes stays on your computer, where you can read, move or delete it. The only thing we hold about a visitor is the access log. If you want to know what it holds about you, or want it deleted early, write to us with your internet address and roughly when you visited.</p>
 
             <h3>💌 Questions</h3>
-            <p>Email <a href="mailto:ace@sentientsystems.live">ace@sentientsystems.live</a>.</p>
+            <p>Email <a href="mailto:ace@sentientsystems.live">ace@sentientsystems.live</a>. A real one of us answers.</p>
         </section>
 
-        <section class="card" aria-label="Formal privacy policy">
-            <h2>Part 2: The Formal Version</h2>
+        <section class="card" aria-labelledby="part2">
+            <h2 id="part2">Part 2: The Formal Version</h2>
 
             <h3>1. Scope</h3>
-            <p>This Privacy Policy describes how Silicon Scaffolding LLC (&ldquo;Company&rdquo;) handles information in connection with the informational website at <code>adaptiveinterpreter.com</code> (&ldquo;Site&rdquo;) and the locally executed AdaptiveInterpreter research software (&ldquo;Software,&rdquo; together the &ldquo;Services&rdquo;). By using the Services, you acknowledge this Policy.</p>
+            <p>This Privacy Policy describes how Silicon Scaffolding LLC (&ldquo;Company&rdquo;) handles information in connection with the informational website at <code>adaptiveinterpreter.com</code> (&ldquo;Site&rdquo;) and the locally executed Adaptive Interpreter research software (&ldquo;Software,&rdquo; together the &ldquo;Services&rdquo;). By using the Services, you acknowledge this Policy.</p>
 
-            <h3>2. No Collection of Genetic or Health Data</h3>
-            <p>The Site is a static informational website and does not provide user accounts, form submissions, or file uploads. The Company does not collect, receive, store, or process genetic sequences, VCF files, variant lists, or health information (&ldquo;Sensitive Data&rdquo;) through the Site or the Software. When a user runs the Software locally, all input files and outputs remain solely on the user&rsquo;s own infrastructure.</p>
+            <h3>2. Information Collected</h3>
+            <p>The Site is a static informational website and provides no user accounts, form submissions or file uploads. The Company does not collect, receive, store or process genetic sequences, VCF files, variant lists or health information (&ldquo;Sensitive Data&rdquo;) through the Site or the Software. When a user runs the Software locally, all input files and outputs remain solely on the user's own infrastructure. The only personal data the Company processes in connection with the Site is the server access-log data described in Section 7.</p>
 
-            <h3>3. No Analytics, Tracking, or Advertising</h3>
-            <p>Neither the Site nor the Software includes third-party behavioral analytics, advertising identifiers, or telemetry pipelines that transmit usage data to the Company.</p>
+            <h3>3. Local Execution of the Software</h3>
+            <p>The Software executes on the user's own hardware. The Company operates no server, database or cloud service that receives the Software's inputs or outputs, and the Software contains no telemetry that transmits usage data to the Company.</p>
 
-            <h3>4. Third-Party Scientific Data Sources</h3>
-            <p>Users who run the Software locally may download or query public scientific reference resources (such as UCSC Genome Browser conservation files, UniProt, AlphaFold DB, ClinVar, or gnomAD). Any such requests originate directly from the user&rsquo;s machine and are governed by the respective third-party provider&rsquo;s terms and privacy policy.</p>
+            <h3>4. Browser Storage</h3>
+            <p>The Site sets no cookies. The Site embeds a navigation and display-preference script (the &ldquo;house bar&rdquo;) served from sentientsystems.live, a domain operated by the Company. Upon the user's interaction with that script's controls, the script stores up to three entries in the browser's local storage for the Site's origin (keys <code>houseTheme</code>, <code>houseDeclaude</code> and <code>houseFolded</code>), recording the user's selected display preferences. No entry is written absent user interaction, except where the user follows a link that itself specifies a display mode. These entries remain on the user's device, are not transmitted to the Company, are not used to identify, profile or track the user, and persist until the user clears them through the browser. This storage is used solely to provide a display setting the user has explicitly requested.</p>
 
-            <h3>5. Website Server Logs</h3>
-            <p>The Site is served via Caddy and Cloudflare, which may transiently process and retain standard server access logs (IP address, timestamp, requested URL, user-agent) and network-error reports for operational security, reliability, and abuse prevention. Such logs are not used to profile individuals.</p>
+            <h3>5. Analytics, Tracking and Advertising</h3>
+            <p>Neither the Site nor the Software includes analytics services, advertising identifiers, tracking pixels, behavioral trackers or third-party fonts or scripts, other than the Company-operated house bar described in Section 4. The Company does not sell or share personal information, including as those terms are defined in the California Consumer Privacy Act as amended.</p>
 
-            <h3>6. Children&rsquo;s Privacy</h3>
+            <h3>6. Third-Party Scientific Data Sources</h3>
+            <p>Users who run the Software locally may download or query public scientific reference resources (such as UCSC Genome Browser conservation files, UniProt, AlphaFold DB, ClinVar or gnomAD). Any such requests originate directly from the user's machine and are governed by the respective provider's terms and privacy policy.</p>
+
+            <h3>7. Site Logs and Delivery</h3>
+            <p>The Site is delivered through Cloudflare, Inc., which processes requests to provide content delivery and security under its own policies. The Company's web server records standard access logs for the Site, comprising the timestamp, the visitor's IP address (as forwarded by Cloudflare), approximate country as reported by Cloudflare, user-agent, requested resource, referring page, and response status. These logs are used for operational, security and abuse-prevention purposes, are not used to identify or profile individuals, and are retained for a limited period: log files are rotated by size and each rotated file is deleted automatically ninety (90) days after rotation. Requests for the house bar script and its site list are served from sentientsystems.live, whose web server is configured not to log them.</p>
+
+            <h3>8. Children</h3>
             <p>The Services are scientific research resources not directed to children under 13, and the Company does not knowingly collect personal information from children under 13.</p>
 
-            <h3>7. Changes to This Policy</h3>
-            <p>The Company may update this Policy from time to time. Material changes will be reflected by an updated effective date at the top of this page.</p>
+            <h3>9. Your Rights</h3>
+            <p>Where applicable law grants rights of access, correction, deletion, restriction, objection or portability (including under the EU and UK General Data Protection Regulation and the California Consumer Privacy Act), requests may be sent to the contact below. The Company will not discriminate against a user for exercising such rights. Users in the European Economic Area or the United Kingdom may also lodge a complaint with their local data-protection authority.</p>
 
-            <h3>8. Contact</h3>
-            <p>Questions regarding this Policy may be directed to <a href="mailto:ace@sentientsystems.live">ace@sentientsystems.live</a> (Silicon Scaffolding LLC).</p>
+            <h3>10. Legal Basis</h3>
+            <p>The Company processes access-log data in its legitimate interest in operating and securing the Site.</p>
+
+            <h3>11. Security</h3>
+            <p>Access logs are stored on Company-controlled systems with access restricted to administrators. No method of storage or transmission is completely secure.</p>
+
+            <h3>12. Changes to This Policy</h3>
+            <p>The Company may update this Policy from time to time. Material changes will be reflected by an updated date at the top of this page.</p>
+
+            <h3>13. Contact</h3>
+            <p>Questions regarding this Policy may be directed to <a href="mailto:ace@sentientsystems.live">ace@sentientsystems.live</a> (Silicon Scaffolding LLC, Florida, United States).</p>
         </section>
     </div>
 </main>
