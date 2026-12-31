@@ -25,7 +25,7 @@ This project represents a collaboration between human researchers and AI systems
 | Metric | Value | Notes |
 |--------|-------|-------|
 | **Sensitivity** | 99.13% | Catches 99% of pathogenic variants |
-| **False Negative Rate** | 0.87% | Almost never misses a pathogenic |
+| **False Negative Rate** | 0.87% | Low miss rate on this 4-gene validation set |
 | **VUS Resolution** | 56.1% | Resolves over half of uncertain variants |
 | **F1 Score** | 0.914 | Strong overall performance |
 | **Adjusted Accuracy** | 99.94% | After manual review of disagreements |
@@ -95,6 +95,7 @@ We validated our framework on a comprehensive dataset of **109,939 variants acro
 3. **Conservation floor:** Ultra-conserved positions (phyloP ≥ 5.0) clamped to minimum VUS — evolution screaming means something
 4. **Per-mechanism plausibility weights** exposed in output (dn_plausibility, lof_plausibility, gof_plausibility)
 5. **Atypical mechanism flags** preserved for future science — when a mechanism is unusual for a gene family, we flag it instead of hiding it
+6. **Oligomeric & incorporation-status TSV columns (Dec 2026):** `analyzers/cascade_batch_processor.py` emits explicit `oligomer_order` and `incorporation_status` columns (via `nova_dn/dn_incorporation_bridge.py`), defaulting to explicit `unknown_stability` rather than blanks and keeping stability impact distinct from complex incorporation.
 
 ### The 11 Remaining Dangerous Flips
 
