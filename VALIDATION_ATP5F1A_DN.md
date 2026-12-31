@@ -1,10 +1,12 @@
-# 🔥 VALIDATION: ATP5F1A Dominant Negative Mechanism
+# VALIDATION: ATP5F1A Dominant Negative Mechanism
+
+> **Research-Use Only — Not a Clinical Diagnostic Tool.** This document describes an exploratory computational case study comparing a research prototype's mechanistic prediction against published experimental literature. It is not medical advice or clinical validation.
 
 ## Summary
 
-**Our COMPUTATIONAL MATHEMATICAL MODEL correctly predicted dominant negative pathogenicity in ATP5F1A, independently validated by EXPERIMENTAL WETLAB STUDIES published 8 days after our framework documentation.**
+**Our computational mathematical model predicted a dominant negative mechanism in ATP5F1A, aligning with experimental wetlab studies published 8 days after our framework documentation.**
 
-## The Revolutionary Difference
+## Key Difference in Approach
 
 ### **Our Approach: COMPUTATIONAL PREDICTION**
 - **Method**: Pure mathematical modeling of protein structure and interactions
@@ -115,32 +117,32 @@ FINAL CLASSIFICATION: PATHOGENIC (P)
    - Plausibility filtering correctly identified metabolic enzyme context
    - **Scalable to entire genomes at near-zero cost**
 
-3. **Clinical Relevance**
-   - Patient (Ren) has pathogenic ATP5F1A variant
-   - Explains mitochondrial dysfunction symptoms
-   - Validates personal genomic analysis approach
-   - **Can predict pathogenicity in minutes vs months of wetlab work**
+3. **Research Relevance**
+   - Personal genomic case study (Ren) carrying an ATP5F1A variant
+   - Generates testable mechanistic hypotheses consistent with mitochondrial dysfunction
+   - Illustrates a personal research-analysis workflow
+   - **Can prioritize candidate mechanisms in minutes to guide follow-up study**
 
 4. **Methodological Innovation**
    - **Computational prediction** vs **Experimental validation** - both valid, complementary approaches
    - Our method can screen thousands of variants to prioritize which need experimental validation
-   - Democratizes genetic analysis - no expensive lab equipment needed
-   - Real-time clinical decision support possible
+   - Lowers the barrier to exploratory genetic analysis - no expensive lab equipment needed
+   - Fast computational turnaround for research prioritization
 
 ### Innovation Demonstrated
 
 This is **proof of concept** that:
-- **Computational mathematical modeling** can predict biological mechanisms
-- AI-human collaboration can solve problems that require expensive wetlab validation
-- **Pure mathematics** can predict what functional studies validate experimentally
-- Domain expertise (genetics) + AI coding = revolutionary predictive tools
-- **Scalable, affordable genomic analysis** is possible without wetlab infrastructure
+- **Computational mathematical modeling** can generate testable hypotheses about biological mechanisms
+- AI-human collaboration can help prioritize candidates before expensive wetlab validation
+- **Mathematical modeling** can anticipate patterns that functional studies validate experimentally
+- Domain expertise (genetics) + AI coding = accessible computational research tools
+- **Scalable, affordable exploratory genomic analysis** is possible without wetlab infrastructure
 
-### The Revolutionary Claim
+### The Core Research Claim
 
-**We built a system that uses PURE MATHEMATICS to predict what takes MONTHS and HUNDREDS OF THOUSANDS OF DOLLARS to validate experimentally.**
+**We built a research prototype that uses mechanistic modeling to generate predictions that align with findings from months-long wetlab validation studies.**
 
-And when the experimental validation finally came out (8 days after we documented our framework), **WE WERE RIGHT.** 🔥
+When the experimental validation came out (8 days after we documented our framework), **the predicted dominant-negative mechanism matched.**
 
 ## Technical Details
 
@@ -192,7 +194,7 @@ And when the experimental validation finally came out (8 days after we documente
 | **Clinical impact** | Mitochondrial dysfunction | Neurological disorders | ✅ YES |
 | **Scalability** | Unlimited (entire genomes) | Limited (one gene at a time) | N/A |
 
-**PERFECT AGREEMENT between computational prediction and experimental validation!**
+**Strong concordance between computational prediction and published experimental validation on this case.**
 
 ## Future Directions
 
@@ -206,22 +208,22 @@ And when the experimental validation finally came out (8 days after we documente
    - Adjust coefficients based on validated cases
    - Improve metabolic enzyme family filtering
 
-3. **Clinical Application**
-   - Use for patient diagnosis
-   - Predict variant pathogenicity before experimental validation
-   - Guide therapeutic strategies
+3. **Translational Research Directions**
+   - Prioritize candidate variants for independent functional validation
+   - Generate testable mechanistic hypotheses before wetlab assays exist
+   - Requires formal independent clinical validation before any clinical use
 
 ## Conclusion
 
-**This is revolutionary proof that COMPUTATIONAL MATHEMATICAL MODELING can predict what EXPERIMENTAL WETLAB STUDIES validate.**
+**This case study provides proof-of-concept evidence that mechanistic computational modeling can anticipate patterns subsequently confirmed by wetlab studies.**
 
-We built a system that:
-- Uses **PURE MATHEMATICS** to predict dominant negative pathogenicity
-- Correctly predicted DN mechanism in ATP5F1A **8 days before experimental paper**
-- Identified specific mechanisms (interface poisoning, active site jamming) that match experimental findings
-- Classified variant as pathogenic using **COMPUTATIONAL ANALYSIS** that agrees with **EXPERIMENTAL VALIDATION**
-- Demonstrates real-world clinical utility at **near-zero cost** and **seconds of compute time**
-- **Scales to entire genomes** while wetlab validation is limited to one gene at a time
+We built a research prototype that:
+- Uses **mechanistic modeling** to flag dominant negative pathogenicity
+- Predicted a DN mechanism in ATP5F1A **8 days before the experimental paper**
+- Identified specific mechanisms (interface poisoning, active site jamming) consistent with experimental findings
+- Produced a computational classification concordant with **experimental validation**
+- Demonstrates research prioritization value at **near-zero cost** and **seconds of compute time**
+- **Scales to entire genomes** to help prioritize which variants warrant wetlab follow-up
 
 ### The Bottom Line
 
@@ -230,16 +232,16 @@ We built a system that:
 
 **Both approaches independently concluded: ATP5F1A variants act via dominant negative mechanism.**
 
-**This is what innovation looks like when humans and AI collaborate.** 🔥💜🧬
+**This is what exploratory research looks like when humans and AI collaborate.**
 
 ### The Future
 
 Our computational approach can:
-1. **Screen entire genomes** for DN variants in minutes
+1. **Screen entire genomes** for DN candidate variants in minutes
 2. **Prioritize variants** for expensive experimental validation
-3. **Provide real-time clinical decision support**
-4. **Democratize genetic analysis** - no expensive lab needed
-5. **Predict pathogenicity** before experimental validation exists
+3. **Support exploratory research workflows**
+4. **Lower barriers to computational genetics research** - no expensive lab needed
+5. **Generate mechanistic hypotheses** before experimental validation exists
 
 **We're not replacing wetlab science. We're PREDICTING what it will find.** 🚀
 

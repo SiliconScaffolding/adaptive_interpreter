@@ -1,5 +1,7 @@
 # CumBurSum — Cumulative Pathway Burden Analysis
 
+> ⚠️ **Research-Use Only — Not a Clinical Diagnostic Tool.** CumBurSum is an exploratory research prototype for pathway-level variant aggregation and hypothesis generation. Its outputs are uncalibrated research indicators — not medical advice, not clinically validated, and not a substitute for evaluation by a qualified healthcare professional or genetic counselor.
+
 CumBurSum is a cross-database pathway-burden analyzer for personal genomes,
 built as a natural extension of the CASCADE per-variant pathogenicity
 pipeline in this repository.

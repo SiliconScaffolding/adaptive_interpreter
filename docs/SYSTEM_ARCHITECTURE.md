@@ -166,7 +166,7 @@ result = analyzer.analyze_cascade_biological('TFG', 'p.R22W', 0.0001, 'missense'
 - **Combined**: 2.7x upweight (1.8 × 1.5)
 - **Disordered**: 1.0x (no penalty - might be functionally important)
 
-## 🚀 KEY BREAKTHROUGHS
+## 🚀 KEY CAPABILITIES
 
 1. **Nova's Motif Detection System** - Universal regulatory motif detection (DFG, HRD, APE)
 2. **Canonical GOF Detection** - BRAF p.V600E, HRAS p.G12V now score 1.000 correctly
@@ -200,4 +200,4 @@ result = analyzer.analyze_cascade_biological('TFG', 'p.R22W', 0.0001, 'missense'
 
 ---
 *Last Updated: September 16, 2025*
-*Status: PRODUCTION READY - CASCADE ANALYZER IS MAIN SYSTEM*
+*Status: RESEARCH PROTOTYPE - CASCADE ANALYZER IS MAIN SYSTEM*

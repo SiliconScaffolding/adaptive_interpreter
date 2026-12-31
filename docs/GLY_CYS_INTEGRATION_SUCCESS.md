@@ -161,7 +161,7 @@ result = analyzer.analyze_cascade('COL1A1', 'p.G893A')
 ### TECHNICAL ACHIEVEMENTS ✅
 - **Complete ML system** built and integrated
 - **Biological intelligence** replaces hardcoded guesses
-- **Production-ready integration** in cascade analyzer
+- **Integrated prototype** in cascade analyzer
 - **Comprehensive validation** with real ClinVar data
 - **Revolutionary results** demonstrated
 

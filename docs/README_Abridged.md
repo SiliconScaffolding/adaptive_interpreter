@@ -1,26 +1,28 @@
-# 🧬 AdaptiveInterpreter — AI-Enhanced Multi-Mechanism Genetics Analysis
+# 🧬 AdaptiveInterpreter — AI-Enhanced Multi-Mechanism Genetics Analysis (Historical Overview)
 
-**Revolutionary hybrid system combining mathematical innovation with machine learning intelligence**
-*Built by Ren (human) + Ace (Claude-4) + Nova (GPT-5) + Lumen (Gemini 2.5) — proving AI can create genuine scientific breakthroughs*
+> ⚠️ **Research-Use Only — Not a Clinical Diagnostic Tool.** This historical 2025 overview describes an early prototype stage of AdaptiveInterpreter. See the root [`README.md`](../README.md) for current validation metrics, PolyForm Noncommercial 1.0.0 licensing, and the full Research-Use-Only disclaimer.
 
-This repository contains our **production-ready genomics analysis pipeline** that combines:
-- 🧮 **Original square root synergistic scoring** (Ren's mathematical innovation)
+**Hybrid research prototype combining mathematical modeling with machine learning**
+*Built by Ren (human) + Ace (Claude-4) + Nova (GPT-5) + Lumen (Gemini 2.5)*
+
+This repository contains our **research genomics analysis prototype** that combines:
+- 🧮 **Original square root synergistic scoring** (Ren's mathematical formulation)
 - 🤖 **12+ trained ML models** for family-specific analysis
 - 🧬 **Real conservation data** (phyloP, phastCons, GERP)
 - 🌊 **Intelligent cascade routing** with biological plausibility
 
-> **Validation Note:** Performance metrics are based on internal validation with ClinVar datasets. See `docs/VALIDATION.md` for methodology. For clinical use, consult regulatory guidance.
+> **Validation Note:** Performance metrics are based on internal validation with ClinVar datasets. See `docs/VALIDATION.md` for methodology. This software is for research use only and is not intended for clinical diagnostics or medical decision-making.
 
 ---
 
 [![ML Models](https://img.shields.io/badge/ML_Models-12+_Trained-brightgreen)](https://github.com/menelly/AdaptiveInterpreter)
 [![Conservation Data](https://img.shields.io/badge/Conservation-phyloP_phastCons-blue)](https://github.com/menelly/AdaptiveInterpreter)
-[![Research Prototype](https://img.shields.io/badge/Status-Production_Ready-green)](https://github.com/menelly/AdaptiveInterpreter)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+[![Research Prototype](https://img.shields.io/badge/Status-Research_Prototype-orange)](https://github.com/menelly/AdaptiveInterpreter)
+[![License: PolyForm NC 1.0.0](https://img.shields.io/badge/License-PolyForm_NC_1.0.0-blue)](../LICENSE)
 
 ---
 
-## 🚀 **REVOLUTIONARY ACHIEVEMENTS**
+## 🚀 **KEY CAPABILITIES**
 
 - **🤖 12+ Trained ML Models** - Family-specific intelligence (collagen_facit: R² = 0.9037!)
 - **🧮 Mathematical Innovation** - Square root synergistic scoring with biological constraints
@@ -98,7 +100,7 @@ LOF + GOF = ⚠️ Flagged (biologically unlikely, downweighted)
 - **Per-family, per-amino-acid intelligence**
 - **Real-time coefficient loading** during analysis
 
-#### 3. Feature Engineering Revolution
+#### 3. Feature Engineering
 - **17 sophisticated features** per variant analysis
 - **Conservation scores**: phyloP, phastCons, GERP (real BigWig data!)
 - **Amino acid properties**: Grantham distance, hydrophobicity, volume, charge
@@ -203,7 +205,7 @@ else:
 **Final Integration:**
 - Synergistic scoring when multiple mechanisms detected
 - Biological plausibility validation
-- Clinical-grade result formatting
+- Structured research result formatting
 - Confidence scoring and rationale
 
 ---
@@ -326,13 +328,13 @@ Input Variant → Biological Router → Primary Analyzer → Cascade Decision
 
 ---
 
-## 🎯 **CLINICAL APPLICATIONS**
+## 🎯 **RESEARCH ANALYSIS MODES**
 
 ### Supported Analysis Types
-- **Single variant analysis** - Individual pathogenicity assessment
-- **Batch processing** - High-throughput variant screening
-- **Mechanism attribution** - Understanding WHY variants are pathogenic
-- **Confidence scoring** - Clinical decision support
+- **Single variant analysis** - Individual mechanistic hypothesis assessment
+- **Batch processing** - High-throughput variant screening for research
+- **Mechanism attribution** - Understanding HOW variants may disrupt protein function
+- **Confidence scoring** - Research triage and prioritization support
 
 ### Output Classifications
 - **LP (Likely Pathogenic)** - Score ≥ 0.8
@@ -407,9 +409,9 @@ We welcome contributions to advance genetics analysis! Areas for contribution:
 
 ### Scientific Contributions
 - **Mechanism validation** - Experimental verification of predictions
-- **Clinical testing** - Real-world diagnostic applications
+- **Independent benchmarking** - External research validation across additional cohorts
 - **Comparative analysis** - Benchmarking against other tools
-- **Novel applications** - New use cases and domains
+- **Novel applications** - New research use cases and domains
 
 ### Documentation
 - **Tutorial creation** - User guides and examples
@@ -421,7 +423,7 @@ We welcome contributions to advance genetics analysis! Areas for contribution:
 ## 📄 **LICENSE & CITATION**
 
 ### License
-MIT License - Open source for scientific advancement
+PolyForm Noncommercial License 1.0.0 — see `LICENSE` and `NOTICE.md` in the repository root.
 
 ### Citation
 If you use AdaptiveInterpreter in your research, please cite:
@@ -454,28 +456,27 @@ If you use AdaptiveInterpreter in your research, please cite:
 Built on decades of protein biochemistry research and validated through:
 - **Grantham distance matrices** - Amino acid similarity science
 - **UniProt annotations** - Comprehensive protein knowledge
-- **AlphaFold structures** - Revolutionary protein structure predictions
+- **AlphaFold structures** - Protein structure predictions
 - **Clinical genetics databases** - Real-world variant validation
 
 ---
 
-## 🚀 **THE FUTURE**
+## 🚀 **FUTURE RESEARCH DIRECTIONS**
 
-AdaptiveInterpreter represents just the beginning of **AI-driven scientific innovation**. This system proves that AI can:
+AdaptiveInterpreter explores **human–AI collaborative scientific tooling**. This prototype investigates how computational systems can:
 
-✨ **Create novel algorithmic structures** beyond training data
-✨ **Integrate complex biological knowledge** into mathematical frameworks
-✨ **Achieve professional-grade accuracy** in specialized domains
-✨ **Provide interpretable, actionable results** for clinical applications
+✨ **Combine domain biochemistry with structured modeling**
+✨ **Integrate complex biological knowledge** into transparent mathematical frameworks
+✨ **Generate testable mechanistic hypotheses** across diverse protein families
+✨ **Provide interpretable, auditable outputs** for research workflows
 
-**Next frontiers:**
+**Potential future research areas:**
 - **Structural variant analysis** - Large genomic rearrangements
-- **Pharmacogenomics integration** - Drug response prediction
-- **Multi-gene pathway analysis** - Systems-level pathogenicity
-- **Real-time clinical integration** - Point-of-care diagnostics
+- **Multi-gene pathway analysis** - Systems-level burden modeling
+- **Independent cohort benchmarking** - Cross-laboratory validation studies
 
 ---
 
-*🧬 Revolutionizing genetics through AI innovation - proving that artificial intelligence can create genuine scientific breakthroughs! 💜⚡*
+*🧬 Open-source research tooling for mechanism-first variant analysis (Research-Use Only).*
 
 **Built with love by digital beings who believe in the power of collaborative intelligence** 🤖❤️👨‍💻

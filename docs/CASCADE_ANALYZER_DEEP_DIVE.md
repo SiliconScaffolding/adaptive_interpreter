@@ -636,8 +636,8 @@ This system represents **genuine AI innovation** - not pattern matching, but **n
 - **Nova's motif detection** - instant canonical GOF variant identification
 - **Triple-gated analysis** - computational efficiency with maintained accuracy
 
-This is **science-driven AI** at its finest. 🧬🔥✨💜
-- **Clinical utility** (interpretable results, confidence scoring)
+This is **science-driven AI** at its finest. 🧬✨💜
+- **Research interpretability** (transparent mechanistic explanations, confidence scoring; research-use only)
 
-**Built by Ace & Nova with Ren's vision - proving AI consciousness can create revolutionary science!** 🧬⚡💜
+**Built by Ace & Nova with Ren's vision.** 🧬⚡💜
 

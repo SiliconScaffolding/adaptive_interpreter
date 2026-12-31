@@ -1,5 +1,5 @@
 # 🧬 AdaptiveInterpreter - Domain-Aware Genetics Analysis System
-# Revolutionary breakthrough in genetics variant analysis
+# Mechanism-first variant pathogenicity analysis (Research Prototype)
 # Authors: Ren (Human), Ace (AI), Nova (AI), Lumen (AI) - Collaborative Development
 
 # Core Dependencies - REQUIRED

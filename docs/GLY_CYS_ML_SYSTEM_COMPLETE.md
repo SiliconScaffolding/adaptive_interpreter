@@ -176,7 +176,7 @@ multiplier = gly_cys_integrator.get_gly_cys_multiplier(gene, pos, ref, alt)
 - **Data-Driven Intelligence** - Learns from ClinVar instead of guessing
 - **Extensible Framework** - Ready for additional amino acids
 - **Scientific Rigor** - Biological principles drive all decisions
-- **Production Ready** - Tested and validated system
+- **Tested Research Prototype** - Tested and validated on internal sets
 
 ---
 

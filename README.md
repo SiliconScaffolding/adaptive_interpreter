@@ -6,6 +6,8 @@
 [![VUS Resolution: 25.7%](https://img.shields.io/badge/VUS_Resolution-25.7%25-blue)](outputs_missense_v2/)
 [![Specificity: 78.3%](https://img.shields.io/badge/Specificity-78.3%25-green)](outputs_missense_v2/)
 
+> ⚠️ **Research-Use Only — Not a Clinical Diagnostic Tool.** AdaptiveInterpreter is an open-source research prototype for exploratory, mechanism-resolved variant analysis and hypothesis generation. It is not FDA-cleared, not clinically validated, and not intended to diagnose, treat, cure, or prevent any disease. See [Disclaimer](#disclaimer) below.
+
 **AdaptiveInterpreter** is a computational framework for predicting the pathogenicity of genetic variants using a **mechanism-first** approach. Unlike traditional "black box" tools, AdaptiveInterpreter explicitly models how proteins fail—Loss of Function (LOF), Dominant Negative (DN), Gain of Function (GOF), and Interface Disruption—and provides mechanistic explanations for every prediction.
 
 **Key Innovation:** First computational system to simultaneously score **multiple pathogenic mechanisms** including Dominant Negative effects, enabling detection of complex semi-dominant inheritance patterns. Achieves **99.1% sensitivity** and **56% VUS resolution** on complex immunology genes while maintaining a **0.87% false negative rate**.
@@ -45,7 +47,7 @@ This project represents a collaboration between human researchers and AI systems
 
 1. **Semi-Dominant Mechanism Detection:** System successfully identifies variants with simultaneous DN and GOF signatures—a hallmark of complex STAT1/STAT3 pathology
 2. **Cross-Validation:** Developed on collagen/ion channel genes, validated on transcription factors and inflammasome proteins
-3. **Low False Negatives:** Prioritizes sensitivity over specificity (appropriate for rare disease diagnostics where missing a pathogenic variant has severe consequences)
+3. **Low False Negatives:** Prioritizes sensitivity over specificity (appropriate for exploratory rare-disease variant prioritization where missing a biologically meaningful candidate carries high cost)
 
 ### Note on Specificity
 

@@ -80,8 +80,8 @@ The failures are explainable:
 
 ## Implications
 
-1. **Clinical:** When evaluating "recessive" diseases with manifesting carriers, check for DN mechanism
-2. **Diagnostic:** High DN score in a gene classified as "AR" → flag for semi-dominant consideration
+1. **Variant Review (Research):** When evaluating "recessive" genes with manifesting carriers, check for a possible DN mechanism
+2. **Prioritization (Research Hypothesis):** High DN score in a gene classified as "AR" → flag for semi-dominant research consideration
 3. **Computational:** DN detection can predict inheritance patterns, not just pathogenicity
 
 ---

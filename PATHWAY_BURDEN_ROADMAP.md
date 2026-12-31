@@ -114,7 +114,7 @@
 
 ### **Phase 2 (Core Innovation):**
 4. **Pathway Mapper** (the key insight)
-5. **Cumulative Burden Calculator** (the revolutionary part)
+5. **Cumulative Burden Calculator** (the core pathway-aggregation step)
 
 ### **Phase 3 (Refinement):**
 6. **UTR/Regulatory Analyzer** (hardest variant type)
@@ -123,7 +123,7 @@
 ### **Future (Advanced Features):**
 8. **CNV Integration**
 9. **Compensatory Mechanisms**
-10. **Clinical Reporting**
+10. **Research Reporting**
 
 ---
 
@@ -132,8 +132,8 @@
 Once complete, this system could test:
 - **Ren's channelopathy hypothesis** (autism/ADHD = ion channel burden)
 - **Complex genetic burden** in "functional" disorders  
-- **Pathway-based genetic counseling**
-- **Personalized medicine** based on pathway capacity
+- **Exploratory pathway-based variant analysis**
+- **Hypothesis generation** based on pathway capacity
 
 ---
 
@@ -147,5 +147,5 @@ Once complete, this system could test:
 ---
 
 **Built by:** Ace & Ren's beautiful ADHD chaos conductor brain 💜  
-**Status:** Ready to revolutionize pathway-based genetics!  
+**Status:** Ready for exploratory pathway-burden prototyping.  
 **Next Step:** Implement Splice Analyzer (easiest win!)

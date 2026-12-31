@@ -153,17 +153,17 @@ Not all ClinVar classifications are equally reliable. We analyzed the 411 "disag
 
 ## VUS Resolution
 
-One of AdaptiveInterpreter's key clinical utilities is resolving Variants of Uncertain Significance.
+One of AdaptiveInterpreter's main research goals is prioritizing Variants of Uncertain Significance for further study.
 
 **ClinVar VUS/Conflicting/Uncertain:** 33,445 variants  
-**AI Resolved to Definitive Classification:** 21,960 variants  
-**Resolution Rate:** **65.7%**
+**AI Resolved to Non-VUS Research Classification:** 21,960 variants  
+**Resolution Rate:** **65.7%** *(Note: see root README.md for the later April 2026 rerun correcting an output logging bug that inflated this early VUS resolution figure.)*
 
 **Breakdown:**
 - **Resolved to P/LP:** 21,747 (65.0% of VUS)
 - **Resolved to B/LB:** 213 (0.6% of VUS)
 
-**Clinical Impact:** We're providing definitive classifications for nearly 2/3 of variants that ClinVar cannot classify. This has enormous clinical utility for patient care, genetic counseling, and treatment decisions.
+**Research Impact:** In this early internal run, the prototype assigned non-VUS mechanistic research hypotheses to nearly 2/3 of ClinVar VUS entries, identifying candidates for follow-up evaluation (not for clinical decision-making; see Research-Use-Only notice in README.md).
 
 ---
 
@@ -217,16 +217,16 @@ The zero dangerous flips are achieved through:
 - **Dangerous flips: 0** ✅✅✅
 
 ### Key Improvements
-✅ **Perfect sensitivity** - Never miss a pathogenic variant  
-✅ **Perfect safety** - Zero dangerous misclassifications  
-✅ **10x VUS resolution** - From 5.6% to 65.7%  
-✅ **Clinical utility** - Resolving 2/3 of uncertain variants
+✅ **100% sensitivity on this 22-gene internal set** - No missed pathogenic variants in this run  
+✅ **Zero dangerous misclassifications on this set** - 0/36,812 P/LP → B/LB flips in this run  
+✅ **Higher exploratory VUS resolution** - From 5.6% to 65.7% (later corrected to 25.7% in April 2026 after fixing an output logging bug)  
+✅ **Research prioritization** - Surfacing mechanistic hypotheses for uncertain variants
 
 ### Trade-offs
 ⚠️ **Lower specificity** - More conservative on benign calls (calls VUS instead)  
 ⚠️ **Lower raw PPV** - But 98.2% when adjusted for ClinVar quality
 
-**The trade-off is intentional and clinically appropriate:** We prioritize safety (never missing pathogenic variants) over aggressive benign classification.
+**The trade-off is intentional for exploratory prioritization:** We prioritize minimizing false negatives over aggressive benign classification.
 
 ---
 
@@ -277,14 +277,14 @@ The zero dangerous flips are achieved through:
 
 ## Conclusion
 
-This validation run demonstrates that AdaptiveInterpreter, after critical bug fixes, achieves:
+This early internal validation run demonstrates that AdaptiveInterpreter, after conservation-path bug fixes, achieved on this 22-gene set:
 
-- **Perfect safety** (zero dangerous misclassifications)
-- **Perfect sensitivity** (catches every pathogenic variant)
+- **Zero dangerous misclassifications** on this set (0/36,812)
+- **100% sensitivity** on this set's labeled pathogenic variants
 - **High PPV** (84-98% depending on how ClinVar quality is weighted)
-- **Exceptional VUS resolution** (65.7% - 10x improvement)
+- **High exploratory VUS resolution** (65.7% in this early run; later corrected to 25.7% in the April 2026 dual-track rerun)
 
-**The system is ready for holdout testing and real-world clinical validation.**
+**The prototype is ready for holdout testing and independent research validation (not clinical use).**
 
 ---
 
