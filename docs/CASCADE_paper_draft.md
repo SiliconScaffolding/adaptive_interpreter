@@ -212,9 +212,9 @@ This represents a **novel biological insight** that emerged from mechanism-first
 - Mechanism prediction enables inheritance counseling
 - Reduces diagnostic odyssey for families
 
-### Clinical Utility Statement
+### Research Scope & Potential Future Translational Directions
 
-For patients with variants in semi-dominant genes, Adaptive Interpreter provides two clinically actionable outputs: (1) a pathogenicity classification with 94% PPV when calling pathogenic, and (2) a mechanism prediction that informs recurrence risk counseling. A high DN score suggests dominant inheritance with 50% recurrence risk and potential de novo origin, while a low DN score with high LOF score suggests possible recessive inheritance requiring carrier testing of parents. This dual output addresses a critical gap where current tools provide pathogenicity without mechanistic context.
+In semi-dominant genes, AdaptiveInterpreter is designed as a **research prototype** to generate two testable computational hypotheses: (1) a mechanistic pathogenicity score (94% PPV on this internal semi-dominant set when calling pathogenic), and (2) a mechanism attribution separating dominant-negative (DN) from loss-of-function (LOF) signatures. In research analysis, a high DN score flags a candidate for dominant-mechanism follow-up, whereas a low DN score with a high LOF score flags a candidate consistent with recessive/haploinsufficient biology. This software is **not clinically validated** and is intended strictly for research hypothesis generation; independent clinical validation and evaluation by qualified genetics professionals are required before any clinical or counseling use.
 
 ### Comparison to Existing Tools
 
