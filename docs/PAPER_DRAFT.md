@@ -7,7 +7,7 @@ Length target: 6,000–8,000 words + figures
 ---
 
 ## Abstract (v0.1)
-Dominant negative effects (DNEs) remain a blind spot in variant interpretation, where hard‑coded heuristics—especially proline‑centric penalties—inflate false positives and obscure mechanism. We present AdaptiveInterpreter, a context‑aware framework that routes variants through biologically grounded analyzers, integrates live protein annotation, and translates local context into interpretable predictions. Across collagen (COL1A1), fibrillin (FBN1), and myosin (MYO7A), AdaptiveInterpreter improves specificity in propeptides, preserves sensitivity in active/binding sites, and reduces misclassification relative to heuristic baselines. A proline‑focused logistic model (AUC ~0.90 on curated ClinVar) replaces brittle rules with data‑driven weights, while a de novo Gly–X–Y scanner recovers triple‑helix regions when UniProt lacks explicit annotation. Rather than a black box, AdaptiveInterpreter is an interpretable research framework and a vocabulary for DNEs—routing, weighting, and explaining decisions in ways that align with molecular biology. This reframes variant scoring from assumption‑driven penalties to mechanism‑aware modeling for exploratory research.
+Dominant negative effects (DNEs) remain a blind spot in variant interpretation, where hard‑coded heuristics—especially proline‑centric penalties—inflate false positives and obscure mechanism. We present AdaptiveInterpreter, a context‑aware framework that routes variants through biologically grounded analyzers, integrates live protein annotation, and translates local context into interpretable predictions. Across collagen (COL1A1), fibrillin (FBN1), and myosin (MYO7A), AdaptiveInterpreter improves specificity in propeptides, preserves sensitivity in active/binding sites, and reduces misclassification relative to heuristic baselines. A proline‑focused logistic model (AUC ~0.90 on curated ClinVar) replaces brittle rules with data‑driven weights, while a de novo Gly–X–Y scanner recovers triple‑helix regions when UniProt lacks explicit annotation. Rather than a black box, AdaptiveInterpreter is an interpretable system and a language for DNEs—routing, weighting, and explaining decisions in ways that align with biology and clinical use. This reframes variant scoring from assumption‑driven penalties to mechanism‑aware modeling with practical diagnostic value.
 
 ---
 
@@ -75,7 +75,7 @@ Tone note: “medium salsa.” We favor clear academic prose with occasional mem
 ---
 
 ## Conclusion
-AdaptiveInterpreter reframes variant interpretation for dominant negative effects: a universal, context‑aware, interpretable research framework that aligns mechanistic modeling with biological reality.
+AdaptiveInterpreter reframes variant interpretation for dominant negative effects: a universal, context‑aware, interpretable framework that aligns predictive power with biological reality and clinical utility.
 
 ---
 
