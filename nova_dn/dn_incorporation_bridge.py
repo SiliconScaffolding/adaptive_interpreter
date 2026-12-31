@@ -344,3 +344,74 @@ def evaluate_dn_incorporation_amplification(
         caveats=caveats,
         explanation=explanation,
     )
+
+
+def extract_dn_bridge_columns(record: Dict[str, Any]) -> tuple[str, str]:
+    """Resolve `(oligomer_order, incorporation_status)` strings for a CASCADE TSV row.
+
+    Cross-repo contract with CumBurSum (`adapters/ai_adapter.py`):
+      - `incorporation_status` is ALWAYS explicit (`incorporates`,
+        `does_not_incorporate`, or `unknown_stability`) — NEVER blank — so the
+        three-valued logic is visible in the TSV file itself.
+      - `oligomer_order` is emitted as an integer string when known, else `""`.
+      - Predicted `stability_impact` is NEVER mapped onto folding/assembly
+        stability: only explicit `folding_stability_known=True` evidence (or a
+        precomputed `dn_incorporation` bridge result) can license `incorporates`.
+    """
+    precomputed = record.get("dn_incorporation")
+    if precomputed is not None:
+        if hasattr(precomputed, "incorporation_status"):
+            status_val = getattr(
+                precomputed.incorporation_status, "value", precomputed.incorporation_status
+            )
+            order_val = getattr(precomputed, "oligomer_order", None)
+        elif isinstance(precomputed, dict):
+            status_val = precomputed.get("incorporation_status")
+            order_val = precomputed.get("oligomer_order")
+        else:
+            status_val = None
+            order_val = None
+        status_str = str(status_val or "unknown_stability").strip().lower() or "unknown_stability"
+        order_str = (
+            str(int(order_val))
+            if order_val is not None and str(order_val).strip() != ""
+            else ""
+        )
+        return order_str, status_str
+
+    raw_order = record.get("oligomer_order")
+    try:
+        explicit_order = (
+            int(float(raw_order))
+            if raw_order is not None and str(raw_order).strip() != ""
+            else None
+        )
+    except (ValueError, TypeError):
+        explicit_order = None
+
+    folding_known = bool(record.get("folding_stability_known", False))
+    survives_folding = record.get("subunit_survives_folding") if folding_known else None
+
+    raw_damage = record.get("final_score")
+    if raw_damage is None or raw_damage == "":
+        raw_damage = record.get("raw_score", 0.0)
+    try:
+        damage = float(raw_damage)
+    except (ValueError, TypeError):
+        damage = 0.0
+
+    bridge_res = evaluate_dn_incorporation_amplification(
+        damage=damage,
+        variant=record.get("variant") or record.get("hgvs") or None,
+        variant_type=record.get("variant_type") or record.get("molecular_consequence") or None,
+        aa_position=record.get("aa_position"),
+        protein_length=record.get("protein_length"),
+        cds_pos_nt=record.get("cds_pos_nt"),
+        exon_structure=record.get("exon_structure"),
+        oligomer_order=explicit_order if (explicit_order is not None and explicit_order >= 1) else None,
+        folding_stability_known=folding_known,
+        subunit_survives_folding=survives_folding,
+    )
+    status_str = bridge_res.incorporation_status.value
+    order_str = str(bridge_res.oligomer_order) if bridge_res.oligomer_order is not None else ""
+    return order_str, status_str

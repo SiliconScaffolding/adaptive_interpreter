@@ -781,6 +781,8 @@ class CascadeBatchProcessor:
             'base_lof_score', 'stability_impact', 'structural_impact',
             'functional_impact', 'conservation_impact',
             'smart_multiplier', 'domain_multiplier', 'ml_proline_multiplier',
+            # Three-valued DN incorporation bridge (contract with CumBurSum ai_adapter)
+            'oligomer_order', 'incorporation_status',
             # Evidence-quality confidence (added 2026-04-27 — see CONFIDENCE_SCORE_DESIGN.md)
             'evidence_confidence', 'evidence_confidence_factors',
             # Explanations
@@ -830,6 +832,10 @@ class CascadeBatchProcessor:
 
                 # LOF diagnostics
                 lof_details = r.get('lof_details') or {}
+
+                # Three-valued DN incorporation bridge columns (explicit on every row;
+                # never blank, and NEVER derived from predicted stability_impact).
+                oligomer_order_str, incorporation_status_str = _extract_dn_bridge_columns(r)
 
                 row = {
                     # Identification
@@ -881,6 +887,9 @@ class CascadeBatchProcessor:
                     'smart_multiplier': lof_details.get('smart_multiplier', ''),
                     'domain_multiplier': lof_details.get('domain_multiplier', ''),
                     'ml_proline_multiplier': lof_details.get('ml_proline_multiplier', ''),
+                    # Three-valued DN incorporation bridge
+                    'oligomer_order': oligomer_order_str,
+                    'incorporation_status': incorporation_status_str,
                     # Evidence-quality confidence (computed in cascade_analyzer)
                     'evidence_confidence': r.get('evidence_confidence', ''),
                     'evidence_confidence_factors': r.get('evidence_confidence_factors', ''),
@@ -890,6 +899,20 @@ class CascadeBatchProcessor:
                 }
                 writer.writerow(row)
         print(f"💾 CASCADE results saved to {output_path}")
+
+
+def _extract_dn_bridge_columns(r: Dict) -> tuple:
+    """Delegate CASCADE TSV DN-bridge column extraction to `nova_dn.dn_incorporation_bridge`."""
+    try:
+        from AdaptiveInterpreter.nova_dn.dn_incorporation_bridge import extract_dn_bridge_columns
+    except ImportError:
+        from nova_dn.dn_incorporation_bridge import extract_dn_bridge_columns
+    try:
+        return extract_dn_bridge_columns(r)
+    except Exception:
+        raw_order = r.get('oligomer_order')
+        order_str = str(raw_order).strip() if raw_order is not None else ''
+        return order_str, 'unknown_stability'
 
 def main():
     parser = argparse.ArgumentParser(description="🌊 CASCADE BATCH PROCESSOR")
